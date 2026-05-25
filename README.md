@@ -1,4 +1,4 @@
-# 🍔 HappyMeals - Food Ordering App
+# HappyMeals - Food Ordering App
 
 A full-stack MERN (MongoDB, Express, React, Node.js) food ordering platform inspired by Foodpanda, featuring customer authentication, restaurant browsing, order management, and partner dashboards with bilingual support (English & Bengali).
 
@@ -9,7 +9,7 @@ A full-stack MERN (MongoDB, Express, React, Node.js) food ordering platform insp
 - **Nodemon** - Development auto-reload
 - **dotenv** - Environment variables
 
-## 📋 Project Structure & Features:
+## Project Structure & Features:
 
 ```
 HappyMeal Food Ordering/
@@ -26,7 +26,7 @@ HappyMeal Food Ordering/
 │   │   └── robots.txt                    # SEO robots file
 │   │
 │   ├── src/
-│   │   ├── components/                   # ✨ Reusable UI Components
+│   │   ├── components/                   # Reusable UI Components
 │   │   │   ├── ChatbotAssistant.js       # AI combo recommendation chatbot
 │   │   │   ├── ChatbotAssistant.css      # Chatbot styling
 │   │   │   ├── ComboCard.js              # Combo suggestion card
@@ -38,7 +38,7 @@ HappyMeal Food Ordering/
 │   │   │   ├── PopularDishes.js          # Popular dishes section
 │   │   │   └── RestaurantCard.js         # Restaurant card display
 │   │   │
-│   │   ├── pages/                        # 📄 Full Page Components
+│   │   ├── pages/                        # Full Page Components
 │   │   │   ├── CheckoutPage.js           # Order checkout & payment
 │   │   │   ├── CustomerOrderTrackingPage.js  # Order status tracking
 │   │   │   ├── CustomerProfilePage.js    # User profile & order history
@@ -54,13 +54,13 @@ HappyMeal Food Ordering/
 │   │   │   ├── RestaurantPartnerPage.js  # Partner registration
 │   │   │   └── ShopManagementPage.js     # Menu & offer management
 │   │   │
-│   │   ├── services/                     # 🔌 API Integration
+│   │   ├── services/                     # API Integration
 │   │   │   └── api.js                    # Axios HTTP client & endpoints
 │   │   │
-│   │   ├── utils/                        # 🛠️ Utility Functions
+│   │   ├── utils/                        # Utility Functions
 │   │   │   └── translations.js           # i18n translation strings
 │   │   │
-│   │   ├── App.js                        # 🎯 Main application component
+│   │   ├── App.js                        # Main application component
 │   │   ├── index.js                      # React entry point
 │   │   └── index.css                     # Global styles & Tailwind
 │   │
@@ -73,11 +73,11 @@ HappyMeal Food Ordering/
 │
 ├── Backend/                              # Express.js API Server
 │   ├── src/
-│   │   ├── config/                       # ⚙️ Configuration Files
+│   │   ├── config/                       # Configuration Files
 │   │   │   ├── db.js                     # MongoDB connection setup
 │   │   │   └── env.js                    # Environment variables loader
 │   │   │
-│   │   ├── controllers/                  # 🎮 Business Logic Layer
+│   │   ├── controllers/                  # Business Logic Layer
 │   │   │   ├── analyticsController.js    # Popular dishes & metrics
 │   │   │   ├── authController.js         # Authentication & authorization
 │   │   │   ├── chatbotController.js      # AI combo generation
@@ -85,11 +85,11 @@ HappyMeal Food Ordering/
 │   │   │   ├── partnerController.js      # Partner management
 │   │   │   └── restaurantController.js   # Restaurant & menu operations
 │   │   │
-│   │   ├── middleware/                   # 🛡️ Express Middleware
+│   │   ├── middleware/                   # Express Middleware
 │   │   │   ├── auth.js                   # JWT token verification
 │   │   │   └── error.js                  # Global error handler
 │   │   │
-│   │   ├── models/                       # 📊 Database Schemas (Mongoose)
+│   │   ├── models/                       # Database Schemas (Mongoose)
 │   │   │   ├── MenuItem.js               # Menu item schema
 │   │   │   ├── Order.js                  # Order schema
 │   │   │   ├── Partner.js                # Restaurant partner schema
@@ -97,7 +97,7 @@ HappyMeal Food Ordering/
 │   │   │   ├── Review.js                 # Customer review schema
 │   │   │   └── User.js                   # Customer user schema
 │   │   │
-│   │   ├── routes/                       # 🛣️ API Endpoint Definitions
+│   │   ├── routes/                       # API Endpoint Definitions
 │   │   │   ├── analytics.js              # GET /api/analytics/*
 │   │   │   ├── auth.js                   # POST /api/auth/*
 │   │   │   ├── chatbot.js                # POST /api/chatbot/*
@@ -105,7 +105,7 @@ HappyMeal Food Ordering/
 │   │   │   ├── partners.js               # CRUD /api/partners/*
 │   │   │   └── restaurants.js            # CRUD /api/restaurants/*
 │   │   │
-│   │   ├── scripts/                      # 🔧 Utility Scripts
+│   │   ├── scripts/                      # Utility Scripts
 │   │   │   ├── check-chatbot-fields.js   # Verify chatbot data
 │   │   │   ├── check-menuitems.js        # Verify menu items
 │   │   │   ├── check-offer.js            # Check active offers
@@ -116,19 +116,19 @@ HappyMeal Food Ordering/
 │   │   │   ├── test-chatbot-helpers.js   # Test chatbot functions
 │   │   │   └── verify-images.js          # Verify image uploads
 │   │   │
-│   │   ├── uploads/                      # 📁 Uploaded Files Storage
+│   │   ├── uploads/                      # Uploaded Files Storage
 │   │   │   └── *.jpg, *.png, *.webp      # Restaurant & menu images
 │   │   │
-│   │   ├── utils/                        # 🛠️ Helper Functions
+│   │   ├── utils/                        # Helper Functions
 │   │   │   ├── chatbotHelper.js          # AI combo generation logic
 │   │   │   ├── email.js                  # Email sending (nodemailer)
 │   │   │   ├── hash.js                   # Password hashing (bcrypt)
 │   │   │   └── tokens.js                 # JWT token management
 │   │   │
-│   │   ├── __tests__/                    # 🧪 Test Files (Jest)
+│   │   ├── __tests__/                    # Test Files (Jest)
 │   │   │   └── api.test.js               # Sample API tests
 │   │   │
-│   │   └── server.js                     # 🚀 Express app entry point
+│   │   └── server.js                     # Express app entry point
 │   │
 │   ├── package.json                      # Backend dependencies
 │   ├── package-lock.json                 # Dependency lock file
@@ -137,9 +137,9 @@ HappyMeal Food Ordering/
 │   ├── .env                              # Environment variables (NOT in Git)
 │   └── .env.example                      # Environment template
 │
-├── API_DOCUMENTATION.md                  # 📖 Complete API reference
-├── SUSTAINABILITY_PLAN.md                # 📈 Scalability & maintenance plan
-├── README.md                             # 📘 Project overview & setup
+├── API_DOCUMENTATION.md                  # Complete API reference
+├── SUSTAINABILITY_PLAN.md                # Scalability & maintenance plan
+├── README.md                             # Project overview & setup
 ├── fix_authors.py                        # Git author fix script
 ├── test-upload.html                      # File upload test page
 └── .gitignore                            # Git ignore rules
@@ -147,7 +147,7 @@ HappyMeal Food Ordering/
 
 ---
 
-## 🏗️ Architecture Overview
+## Architecture Overview
 
 ### **Frontend Architecture (React SPA)**
 
@@ -201,7 +201,7 @@ MongoDB Database
 
 ---
 
-## 🔄 Data Flow Examples
+## Data Flow Examples
 
 ### **1. User Signup Flow**
 
@@ -242,7 +242,7 @@ Frontend (ChatbotAssistant.js)
 
 ---
 
-## 🗂️ File Naming Conventions
+## File Naming Conventions
 
 ### **Frontend**
 
@@ -260,7 +260,7 @@ Frontend (ChatbotAssistant.js)
 
 ---
 
-## 📦 Key Dependencies
+## Key Dependencies
 
 ### **Frontend**
 
@@ -291,7 +291,7 @@ Frontend (ChatbotAssistant.js)
 
 ---
 
-## 🔐 Environment Variables
+## Environment Variables
 
 **Backend (.env)**
 
@@ -315,7 +315,7 @@ REACT_APP_API_URL=http://localhost:5000/api
 
 ---
 
-## 🚀 Running the Project
+## Running the Project
 
 ### **Development Mode**
 
@@ -353,7 +353,7 @@ npm start            # Runs production server
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ### **Run Tests**
 
@@ -394,7 +394,7 @@ Automated testing runs on every push via `.github/workflows/test.yml`
 
 ---
 
-## 🎯 Key Features by Component
+## Key Features by Component
 
 ### **Frontend Components**
 
@@ -457,7 +457,7 @@ Automated testing runs on every push via `.github/workflows/test.yml`
 
 ---
 
-## 🔧 Configuration Files
+## Configuration Files
 
 **Frontend:**
 
@@ -475,7 +475,7 @@ Automated testing runs on every push via `.github/workflows/test.yml`
 
 - `.github/workflows/test.yml` - CI/CD pipeline
 
-## 🎨 Design Patterns Used
+## Design Patterns Used
 
 ### **Frontend**
 
@@ -493,7 +493,7 @@ Automated testing runs on every push via `.github/workflows/test.yml`
 
 ---
 
-## 🔒 Security Features
+## Security Features
 
 ✅ JWT authentication with expiration  
 ✅ Password hashing with bcrypt  
@@ -506,7 +506,7 @@ Automated testing runs on every push via `.github/workflows/test.yml`
 
 ---
 
-## 🚀 Future Enhancements
+## Future Enhancements
 
 ### **Suggested Structure Additions**
 
